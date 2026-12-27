@@ -1,0 +1,33 @@
+cd ~
+  372  pwd
+  373  mkdir LaboratorioLinux
+  374  cd LaboratorioLinux/
+  375  mkdir documentos
+  376  mkdir logs
+  377  mkdir scripts
+  378  ls --all
+  379  ls -R
+  380  cd documentos/
+  381  touch anotacoes.txt
+  382  echo "O objetivo deste laboratório é demonstrar o meu conhecimento em Linux básico. Mesmo assim, a minha verdadeira meta é aprender Linux avançado e ultilizá-lo na área de Segurança da Informação." > anotacoes.txt
+  383  cd ..
+  384  cd logs/
+  385  touch acessos.log
+  386  echo "27/12/2026 14:40 - Usuario: leonardo - Status: login realizado" > acessos.log
+  387  echo "27/12/2026 14:41 - Usuario: maria -
+  388  cd ..
+  389  cd scripts/
+  390  touch verificacao.py
+  391  echo 'print("Laboratorio Linux iniciado!")' > verificacao.py
+  392  cd ..
+  393  cd documentos/
+  394  cat anotacoes.txt
+  395  cd ..
+  396  cd logs/
+  397  cat acessos.log
+  398  cd ..
+  399  cd scripts/
+  400  cat verificacao.py
+  401  python3 verificacao.py
+  402  cd ..
+  403  ls -R
