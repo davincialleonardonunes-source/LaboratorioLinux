@@ -1,0 +1,1 @@
+print("Laboratorio Linux iniciado!")
